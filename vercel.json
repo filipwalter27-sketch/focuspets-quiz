@@ -1,0 +1,7 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "outputDirectory": "public",
+  "buildCommand": "",
+  "regions": ["fra1"],
+  "functions": { "api/game.js": { "maxDuration": 10 } }
+}

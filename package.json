@@ -1,0 +1,6 @@
+{
+  "name": "focuspets-quiz",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" }
+}
